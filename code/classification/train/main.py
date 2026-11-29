@@ -10,8 +10,9 @@ import torch
 from parsing_utils import make_omegaconf_resolvers
 from pytorch_lightning.callbacks import ModelCheckpoint
 
-os.environ["WANDB_API_KEY"] = '***REMOVED***' 
-os.environ["WANDB_MODE"] = "offline"   
+# W&B runs offline; set WANDB_API_KEY in the environment only if online
+# logging is explicitly needed.
+os.environ["WANDB_MODE"] = "offline"
 
 @hydra.main(version_base=None, config_path="./cli_configs", config_name="train")
 def main(cfg):
