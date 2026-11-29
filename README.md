@@ -1,5 +1,13 @@
 # VLM3D 2025
 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-VLM3D--2025-181717?logo=github&logoColor=white)](https://github.com/yinghemedical/VLM3D-2025)
+[![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Report%20Generation-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task1-ReportGeneration)
+[![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Classification-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task2-AbnormalityClassifications)
+
+</div>
+
 Team: **Medical Image Insights**
 
 This repository contains code for the VLM3D@MICCAI 2025 multi-abnormality
