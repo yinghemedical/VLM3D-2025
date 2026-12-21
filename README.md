@@ -1,4 +1,6 @@
-# VLM3D 2025
+# Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation
+
+**VLM3D 2025 · Medical Image Insights**
 
 <div align="center">
 
@@ -8,8 +10,6 @@
 [![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Classification-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task2-AbnormalityClassifications)
 
 </div>
-
-Team: **Medical Image Insights**
 
 > **Paper**: [arXiv:2612.21761](https://arxiv.org/abs/2612.21761)
 
