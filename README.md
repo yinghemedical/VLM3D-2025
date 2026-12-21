@@ -2,6 +2,7 @@
 
 <div align="center">
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.21761-B31B1B.svg)](https://arxiv.org/abs/2612.21761)
 [![GitHub](https://img.shields.io/badge/GitHub-VLM3D--2025-181717?logo=github&logoColor=white)](https://github.com/yinghemedical/VLM3D-2025)
 [![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Report%20Generation-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task1-ReportGeneration)
 [![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Classification-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task2-AbnormalityClassifications)
@@ -9,6 +10,8 @@
 </div>
 
 Team: **Medical Image Insights**
+
+> **Paper**: [arXiv:2612.21761](https://arxiv.org/abs/2612.21761)
 
 This repository contains code for the VLM3D@MICCAI 2025 multi-abnormality
 classification and report generation tracks. Classification code is in
@@ -149,6 +152,17 @@ the upstream RadBERT checkpoint for F1/CRG reproduction.
 
 Training and evaluation use the
 [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE).
+
+If you use the VLM3D 2025 code or model weights, please cite:
+
+```bibtex
+@article{chen2026diagnose,
+  title={Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation},
+  author={Chen, Jiawei and Shi, Yiming and Shi, Pengcheng and Fang, Yunhan and Liu, Jiaqi and Zhang, Xinglin and Chen, Yirong and Zhang, Minghui},
+  journal={arXiv preprint arXiv:2612.21761},
+  year={2026}
+}
+```
 
 If you use the CT-RATE dataset, please cite:
 

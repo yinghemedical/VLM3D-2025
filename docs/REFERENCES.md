@@ -1,5 +1,21 @@
 # References and Usage Terms
 
+## Paper
+
+Jiawei Chen, Yiming Shi, Pengcheng Shi, Yunhan Fang, Jiaqi Liu, Xinglin Zhang,
+Yirong Chen, and Minghui Zhang. *Diagnose Before Reporting: Anatomy-Guided
+Diagnostic Priors for 3D Chest CT Report Generation*. arXiv:2612.21761, 2026.
+[arXiv:2612.21761](https://arxiv.org/abs/2612.21761)
+
+```bibtex
+@article{chen2026diagnose,
+  title={Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation},
+  author={Chen, Jiawei and Shi, Yiming and Shi, Pengcheng and Fang, Yunhan and Liu, Jiaqi and Zhang, Xinglin and Chen, Yirong and Zhang, Minghui},
+  journal={arXiv preprint arXiv:2612.21761},
+  year={2026}
+}
+```
+
 ## Dataset
 
 **CT-RATE**
