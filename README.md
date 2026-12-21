@@ -148,7 +148,7 @@ bash pipeline/run_3039.sh
 RadBERT/RoBERTa are public and are not included. Point the evaluation script to
 the upstream RadBERT checkpoint for F1/CRG reproduction.
 
-## Data and citation
+## Citation
 
 Training and evaluation use the
 [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE).
