@@ -1,4 +1,4 @@
-# Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation
+# [Diagnose Before Reporting: Anatomy-Guided Diagnostic Priors for 3D Chest CT Report Generation](https://arxiv.org/abs/2612.21761)
 
 **VLM3D 2025 · Medical Image Insights**
 
@@ -10,8 +10,6 @@
 [![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Classification-yellow.svg)](https://huggingface.co/yinghemedical/VLM3D2025-Task2-AbnormalityClassifications)
 
 </div>
-
-> **Paper**: [arXiv:2612.21761](https://arxiv.org/abs/2612.21761)
 
 This repository contains code for the VLM3D@MICCAI 2025 multi-abnormality
 classification and report generation tracks. Classification code is in
