@@ -164,19 +164,6 @@ If you use the VLM3D 2025 code or model weights, please cite:
 }
 ```
 
-If you use the CT-RATE dataset, please cite:
-
-```bibtex
-@article{hamamci2026generalist,
-  title={Generalist foundation models from a multimodal dataset for 3D computed tomography},
-  author={Hamamci, Ibrahim Ethem and Er, Sezgin and Wang, Chenyu and Almas, Furkan and Simsek, Ayse Gulnihan and Esirgun, Sevval Nil and Dogan, Irem and Durugol, Omer Faruk and Hou, Benjamin and Shit, Suprosanna and others},
-  journal={Nature Biomedical Engineering},
-  pages={1--19},
-  year={2026},
-  publisher={Nature Publishing Group UK London}
-}
-```
-
 ## License
 
 Code is Apache-2.0. Released model weights are
