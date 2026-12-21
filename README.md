@@ -146,10 +146,12 @@ bash pipeline/run_3039.sh
 RadBERT/RoBERTa are public and are not included. Point the evaluation script to
 the upstream RadBERT checkpoint for F1/CRG reproduction.
 
-## Citation
+## Data
 
 Training and evaluation use the
 [CT-RATE dataset](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE).
+
+## Citation
 
 If you use the VLM3D 2025 code or model weights, please cite:
 
